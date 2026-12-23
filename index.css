@@ -52,32 +52,19 @@ h3 {
   font-size: 1.25rem;
 }
 
-main,
-section,
-header,
-footer {
-  max-width: 72rem;
-  margin-left: auto;
-  margin-right: auto;
-  padding-left: 1.25rem;
-  padding-right: 1.25rem;
-}
-
-main {
-  margin-top: 2rem;
-  margin-bottom: 2rem;
-}
-
-section {
-  margin-bottom: 2.5rem;
-}
-
 header {
   position: sticky;
   top: 0;
   z-index: 100;
   background-color: var(--primary-color);
   border-bottom: 1px solid var(--border-color);
+  padding: 1rem 1.25rem;
+}
+
+header h1 {
+  color: #ffffff;
+  max-width: 72rem;
+  margin: 0 auto 0.5rem;
 }
 
 nav {
@@ -86,8 +73,8 @@ nav {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding-top: 1rem;
-  padding-bottom: 1rem;
+  max-width: 72rem;
+  margin: 0 auto;
 }
 
 nav a {
@@ -107,14 +94,39 @@ nav a:focus {
   outline-offset: 2px;
 }
 
-img {
+main,
+table,
+footer {
+  max-width: 72rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+main {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+}
+
+img,
+iframe {
   display: block;
   max-width: 100%;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.15);
+}
+
+img {
   height: auto;
 }
 
-.hero-img,
-figure img {
-  border-radius: 0.75rem;
-  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.15);
+iframe {
+  border: 0;
+  margin: 1.5rem 0;
 }
